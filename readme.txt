@@ -1,5 +1,3 @@
-Free Download Source Code "Stock Management System"
-
 FIRST Download
 
 1.XAMPP
@@ -30,4 +28,5 @@ pass: admin123
 
 
 ****** https:1sourcecodr.blogspot.com ******
+
 Subcribe my You tube Channel **** 1 Source code ****
